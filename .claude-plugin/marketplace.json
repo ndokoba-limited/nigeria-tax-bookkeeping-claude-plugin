@@ -1,0 +1,12 @@
+{
+  "name": "ng-finance",
+  "description": "Local marketplace for the ng-finance plugin: Nigerian bookkeeping, tax compliance and TCC workflows.",
+  "owner": { "name": "ndokoba limited" },
+  "plugins": [
+    {
+      "name": "ng-finance",
+      "source": "./ng-finance",
+      "description": "Nigerian bookkeeping, tax compliance and Tax Clearance Certificate workflows: statement ingest, categorisation, reconciliation, tax status and TCC evidence packs."
+    }
+  ]
+}

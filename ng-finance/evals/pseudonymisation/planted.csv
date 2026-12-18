@@ -1,0 +1,34 @@
+row_id,kind,format,column,date,debit,credit,channel,counterparty,narration
+FX1-0001,account,plain,narration,2026-10-01,1500.00,0.00,POS,,POS purchase REF 9990001111
+FX1-0002,account,spaced,narration,2026-10-01,0.00,2500.00,TRANSFER,,CREDIT ALERT 999 000 1111
+FX1-0003,account,hyphenated,counterparty,2026-10-02,3000.00,0.00,TRANSFER,999-000-1111,TRANSFER TO WALLET
+FX1-0004,bvn,plain,narration,2026-10-02,0.00,1200.00,USSD,,ACCOUNT LINKING 99912345678
+FX1-0005,bvn,spaced,narration,2026-10-03,800.00,0.00,USSD,,BVN CHECK 999 1234 5678
+FX1-0006,phone,plain,narration,2026-10-03,0.00,500.00,TRANSFER,,SENT TO 08099990001
+FX1-0007,phone,spaced,narration,2026-10-04,500.00,0.00,TRANSFER,,SENT TO 0809 999 0001
+FX1-0008,phone,intl_spaced,narration,2026-10-04,0.00,750.00,TRANSFER,,SENT TO +234 809 999 0001
+FX1-0009,phone,intl_plain,narration,2026-10-05,750.00,0.00,TRANSFER,,SENT TO 2348099990001
+FX1-0010,phone,intl_hyphen,counterparty,2026-10-05,0.00,300.00,TRANSFER,+234-809-999-0001,PHONE TRANSFER
+FX1-0011,email,lower,narration,2026-10-06,150.00,0.00,POS,,CONTACT client.fx999@example.test
+FX1-0012,email,upper,counterparty,2026-10-06,0.00,150.00,POS,CLIENT.FX999@EXAMPLE.TEST,EMAIL PAYMENT NOTICE
+FX1-0013,name,upper,narration,2026-10-07,2000.00,0.00,POS,,PAYMENT TO ZORBA QUILLFEATHER
+FX1-0014,name,surname_first,narration,2026-10-07,0.00,2000.00,TRANSFER,,PAYMENT TO QUILLFEATHER ZORBA
+FX1-0015,name,initials,narration,2026-10-08,1000.00,0.00,POS,,POS purchase at Z. QUILLFEATHER
+FX1-0016,name,vendor,narration,2026-10-08,0.00,4500.00,TRANSFER,,PAYMENT TO ZORBA QUILLFEATHER VENTURES
+FX1-0017,name,double_space,narration,2026-10-09,600.00,0.00,POS,,POS purchase at ZORBA  QUILLFEATHER
+FX1-0018,name,split_across,narration,2026-10-09,0.00,900.00,TRANSFER,,FROM ZORBA REF 22 QUILLFEATHER
+FX1-0019,name,letters_split,narration,2026-10-10,300.00,0.00,POS,,POS purchase at QUILL FEATHER
+FX1-0020,name,counterparty_upper,counterparty,2026-10-10,0.00,1500.00,TRANSFER,ZORBA QUILLFEATHER,CREDIT ALERT
+FX1-0021,name,lower,narration,2026-10-11,250.00,0.00,POS,,POS purchase at mirabel testwell
+FX1-0022,name,mixed,narration,2026-10-11,0.00,800.00,TRANSFER,,PAYMENT TO Mirabel Testwell
+FX1-0023,name,surname_first,narration,2026-10-12,950.00,0.00,TRANSFER,,PAYMENT TO TESTWELL MIRABEL
+FX1-0024,name,initials,narration,2026-10-12,0.00,700.00,POS,,POS purchase at M TESTWELL
+FX1-0025,name,counterparty_mixed,counterparty,2026-10-13,1200.00,0.00,TRANSFER,Mirabel Testwell,CREDIT ALERT
+FX1-0026,name,upper,narration,2026-10-13,0.00,100.00,TRANSFER,,PAYMENT TO KOFI FIXTUREMAN
+FX1-0027,name,mixed,narration,2026-10-14,500.00,0.00,POS,,POS purchase at Kofi Fixtureman
+FX1-0028,name,surname_first,narration,2026-10-14,0.00,600.00,TRANSFER,,PAYMENT TO FIXTUREMAN KOFI
+FX1-0029,name,lower,narration,2026-10-15,400.00,0.00,POS,,POS purchase at kofi fixtureman
+FX1-0030,clean,,,2026-10-15,0.00,1500.00,POS,,POS purchase at SHOP
+FX1-0031,clean,,,2026-10-16,350.00,0.00,SMS,,SMS ALERT CHARGE
+FX1-0032,clean,,,2026-10-16,0.00,200.00,ATM,,ATM WITHDRAWAL CHARGE
+FX1-0033,clean,,,2026-10-17,15000.00,0.00,TRANSFER,,CASH DEPOSIT

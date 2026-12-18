@@ -1,0 +1,11 @@
+{
+  "client_code": "K94",
+  "entity": "company",
+  "year_of_assessment": 2026,
+  "inputs": {
+    "gross_turnover": {"value": 210000, "supplied_by": "synthetic", "date": "2026-11-27", "note": "invented figure for the K94 fixture"},
+    "taxable_supplies_calendar_year": {"value": 210000, "supplied_by": "synthetic", "date": "2026-11-27", "calendar_year": 2026},
+    "total_fixed_assets": {"value": 120000, "supplied_by": "synthetic", "date": "2026-11-27"},
+    "professional_services": {"value": false, "supplied_by": "synthetic", "date": "2026-11-27"}
+  }
+}

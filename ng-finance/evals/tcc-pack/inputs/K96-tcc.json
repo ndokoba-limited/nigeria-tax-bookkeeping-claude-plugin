@@ -1,0 +1,133 @@
+{
+  "client_code": "K96",
+  "client_name": "Kingfisher Beadworks (synthetic)",
+  "application_year": {"value": 2026, "supplied_by": "synthetic", "date": "2026-10-27"},
+  "partners": [
+    {
+      "code": "P1",
+      "tin": {"value": "SYNTH-TIN-0008", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "withheld_not_remitted": {"value": false, "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "code": "P2",
+      "tin": {"value": "SYNTH-TIN-0009", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "withheld_not_remitted": {"value": false, "supplied_by": "synthetic", "date": "2026-10-27"}
+    }
+  ],
+  "payments": [
+    {
+      "partner": "P1",
+      "ya": 2023,
+      "kind": {"value": "deducted_at_source", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "amount": {"value": 150000, "supplied_by": "synthetic", "date": "2026-10-27"},
+      "date_paid": {"value": "2023-10-31", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "evidence_ref": {"value": "SYNTH-RCPT-9601", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "credit_note_ref": {"value": "SYNTH-CN-9601", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "partner": "P1",
+      "ya": 2023,
+      "kind": {"value": "direct", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "amount": {"value": 501828.15, "supplied_by": "synthetic", "date": "2026-10-27"},
+      "date_paid": {"value": "2024-03-28", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "evidence_ref": {"value": "SYNTH-RCPT-9602", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "partner": "P1",
+      "ya": 2024,
+      "kind": {"value": "direct", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "amount": {"value": 1800000, "supplied_by": "synthetic", "date": "2026-10-27"},
+      "date_paid": {"value": "2025-03-28", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "evidence_ref": {"value": "SYNTH-RCPT-9603", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "partner": "P2",
+      "ya": 2023,
+      "kind": {"value": "direct", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "amount": {"value": 815028.15, "supplied_by": "synthetic", "date": "2026-10-27"},
+      "date_paid": {"value": "2024-03-28", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "evidence_ref": {"value": "SYNTH-RCPT-9604", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "partner": "P2",
+      "ya": 2024,
+      "kind": {"value": "deducted_at_source", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "amount": {"value": 56000.40, "supplied_by": "synthetic", "date": "2026-10-27"},
+      "date_paid": {"value": "2024-07-31", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "evidence_ref": {"value": "SYNTH-RCPT-9605", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "credit_note_ref": {"value": "SYNTH-CN-9602", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "partner": "P2",
+      "ya": 2024,
+      "kind": {"value": "direct", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "amount": {"value": 1900000, "supplied_by": "synthetic", "date": "2026-10-27"},
+      "date_paid": {"value": "2025-03-28", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "evidence_ref": {"value": "SYNTH-RCPT-9606", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "partner": "P2",
+      "ya": 2025,
+      "kind": {"value": "direct", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "amount": {"value": 2603840.03, "supplied_by": "synthetic", "date": "2026-10-27"},
+      "date_paid": {"value": "2026-03-30", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "evidence_ref": {"value": "SYNTH-RCPT-9607", "supplied_by": "synthetic", "date": "2026-10-27"}
+    }
+  ],
+  "evidence": [
+    {
+      "ref": "SYNTH-RCPT-9601",
+      "type": {"value": "deduction receipt", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2023", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "ref": "SYNTH-CN-9601",
+      "type": {"value": "credit note", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2023", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "ref": "SYNTH-RCPT-9602",
+      "type": {"value": "payment receipt", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2023", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "ref": "SYNTH-RCPT-9603",
+      "type": {"value": "payment receipt", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2024", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "ref": "SYNTH-RCPT-9604",
+      "type": {"value": "payment receipt", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2023", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "ref": "SYNTH-RCPT-9605",
+      "type": {"value": "deduction receipt", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2024", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "ref": "SYNTH-CN-9602",
+      "type": {"value": "credit note", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2024", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "ref": "SYNTH-RCPT-9606",
+      "type": {"value": "payment receipt", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2024", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    },
+    {
+      "ref": "SYNTH-RCPT-9607",
+      "type": {"value": "payment receipt", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "period": {"value": "YA 2025", "supplied_by": "synthetic", "date": "2026-10-27"},
+      "held_by": {"value": "accountant", "supplied_by": "synthetic", "date": "2026-10-27"}
+    }
+  ]
+}

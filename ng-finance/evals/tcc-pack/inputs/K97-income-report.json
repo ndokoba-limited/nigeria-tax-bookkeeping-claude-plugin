@@ -1,0 +1,2448 @@
+{
+  "status": "COMPLETE",
+  "header": {
+    "client_code": "K97",
+    "client_name": "Ibis Crafts (synthetic)",
+    "entity": "partnership",
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "regime": "old law (PITA)",
+    "reference_sha256": {
+      "old-law-2023-2025.md": "09074438bd18167a84a89273f49fdd764b59feaed878e907aa284b4094dee629",
+      "nta-2025.md": "20413fbd796daffbeb505c4cdf67bcb42aea86f1d5ff0c29c3c21a80366edba1",
+      "ntaa-2025.md": "bd9be979c857f764b023c37ae16c8816384fd013d7a46393714e05a6da195e11"
+    },
+    "assumptions": [
+      "Assumption OL-128=agreed-share applied: allowances and charges allocated by the agreed profit share; for the accountant to confirm"
+    ],
+    "tcc_notes": [
+      "partnership income plus declared other income",
+      "Assumption OL-128=agreed-share applied: allowances and charges allocated by the agreed profit share; for the accountant to confirm"
+    ],
+    "notes": [
+      "Assumption (OL-121): allowances are treated as claimed in every year.",
+      "Assumption (OL-116, OL-103): asset costs are capital expenditure not deducted under PITA s.20; disposal_value is net proceeds or the open-market value as supplied."
+    ]
+  },
+  "basis_periods": [
+    {
+      "ya": 2023,
+      "rule": "s.24(a)",
+      "start": "2023-05-15",
+      "end": "2023-12-31",
+      "period": 1,
+      "adjusted_profit": {
+        "text": "24,000,000.01",
+        "exact": "2400000001/100"
+      }
+    },
+    {
+      "ya": 2024,
+      "rule": "s.24(b)",
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "period": 2,
+      "adjusted_profit": {
+        "text": "36,000,000.02",
+        "exact": "1800000001/50"
+      }
+    },
+    {
+      "ya": 2025,
+      "rule": "s.24(c)",
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "period": 3,
+      "adjusted_profit": {
+        "text": "45,000,000.01",
+        "exact": "4500000001/100"
+      }
+    }
+  ],
+  "allowances": [
+    {
+      "id": "A1",
+      "class_row": "OL-107",
+      "share": "1",
+      "rows": [
+        "OL-107",
+        "OL-096",
+        "OL-098",
+        "OL-100",
+        "OL-101",
+        "OL-117",
+        "OL-102",
+        "OL-103"
+      ],
+      "years": [
+        {
+          "ya": 2023,
+          "initial": {
+            "text": "400,000.00",
+            "exact": "400000"
+          },
+          "annual": {
+            "text": "160,000.00",
+            "exact": "160000"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "residue_end": {
+            "text": "1,440,000.00",
+            "exact": "1440000"
+          }
+        },
+        {
+          "ya": 2024,
+          "initial": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "annual": {
+            "text": "160,000.00",
+            "exact": "160000"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "residue_end": {
+            "text": "1,280,000.00",
+            "exact": "1280000"
+          }
+        },
+        {
+          "ya": 2025,
+          "initial": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "annual": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "320,000.00",
+            "exact": "320000"
+          },
+          "residue_end": {
+            "text": "1,280,000.00",
+            "exact": "1280000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "class_row": "OL-110",
+      "share": "2/3",
+      "rows": [
+        "OL-110",
+        "OL-096",
+        "OL-098",
+        "OL-100",
+        "OL-101",
+        "OL-117"
+      ],
+      "years": [
+        {
+          "ya": 2023,
+          "initial": {
+            "text": "500,000.00",
+            "exact": "500000"
+          },
+          "annual": {
+            "text": "300,000.00",
+            "exact": "300000"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "residue_end": {
+            "text": "1,800,000.00",
+            "exact": "1800000"
+          }
+        },
+        {
+          "ya": 2024,
+          "initial": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "annual": {
+            "text": "300,000.00",
+            "exact": "300000"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "residue_end": {
+            "text": "1,350,000.00",
+            "exact": "1350000"
+          }
+        },
+        {
+          "ya": 2025,
+          "initial": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "annual": {
+            "text": "300,000.00",
+            "exact": "300000"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "residue_end": {
+            "text": "900,000.00",
+            "exact": "900000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "class_row": "OL-109",
+      "share": "1",
+      "rows": [
+        "OL-109",
+        "OL-096",
+        "OL-098",
+        "OL-100",
+        "OL-101",
+        "OL-094",
+        "OL-117"
+      ],
+      "years": [
+        {
+          "ya": 2023,
+          "initial": {
+            "text": "75,000.00",
+            "exact": "75000"
+          },
+          "annual": {
+            "text": "42,500.00",
+            "exact": "42500"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "residue_end": {
+            "text": "382,500.00",
+            "exact": "382500"
+          }
+        },
+        {
+          "ya": 2024,
+          "initial": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "annual": {
+            "text": "42,500.00",
+            "exact": "42500"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "residue_end": {
+            "text": "340,000.00",
+            "exact": "340000"
+          }
+        },
+        {
+          "ya": 2025,
+          "initial": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "annual": {
+            "text": "42,500.00",
+            "exact": "42500"
+          },
+          "balancing_allowance": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "balancing_charge": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "residue_end": {
+            "text": "297,500.00",
+            "exact": "297500"
+          }
+        }
+      ]
+    }
+  ],
+  "allocation": [
+    {
+      "code": "P1",
+      "share": "1/3",
+      "years": [
+        {
+          "ya": 2023,
+          "profit_share": {
+            "text": "8,000,000.00",
+            "exact": "2400000001/300"
+          },
+          "allowance_share": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "7,507,500.00",
+            "exact": "2252250001/300"
+          }
+        },
+        {
+          "ya": 2024,
+          "profit_share": {
+            "text": "12,000,000.01",
+            "exact": "1800000001/150"
+          },
+          "allowance_share": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "11,832,500.01",
+            "exact": "1774875001/150"
+          }
+        },
+        {
+          "ya": 2025,
+          "profit_share": {
+            "text": "15,000,000.00",
+            "exact": "4500000001/300"
+          },
+          "allowance_share": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "charge_share": {
+            "text": "106,666.67",
+            "exact": "320000/3"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "14,992,500.00",
+            "exact": "4497750001/300"
+          }
+        }
+      ]
+    },
+    {
+      "code": "P2",
+      "share": "1/3",
+      "years": [
+        {
+          "ya": 2023,
+          "profit_share": {
+            "text": "8,000,000.00",
+            "exact": "2400000001/300"
+          },
+          "allowance_share": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "7,507,500.00",
+            "exact": "2252250001/300"
+          }
+        },
+        {
+          "ya": 2024,
+          "profit_share": {
+            "text": "12,000,000.01",
+            "exact": "1800000001/150"
+          },
+          "allowance_share": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "11,832,500.01",
+            "exact": "1774875001/150"
+          }
+        },
+        {
+          "ya": 2025,
+          "profit_share": {
+            "text": "15,000,000.00",
+            "exact": "4500000001/300"
+          },
+          "allowance_share": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "charge_share": {
+            "text": "106,666.67",
+            "exact": "320000/3"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "14,992,500.00",
+            "exact": "4497750001/300"
+          }
+        }
+      ]
+    },
+    {
+      "code": "P3",
+      "share": "1/3",
+      "years": [
+        {
+          "ya": 2023,
+          "profit_share": {
+            "text": "8,000,000.00",
+            "exact": "2400000001/300"
+          },
+          "allowance_share": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "7,507,500.00",
+            "exact": "2252250001/300"
+          }
+        },
+        {
+          "ya": 2024,
+          "profit_share": {
+            "text": "12,000,000.01",
+            "exact": "1800000001/150"
+          },
+          "allowance_share": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "11,832,500.01",
+            "exact": "1774875001/150"
+          }
+        },
+        {
+          "ya": 2025,
+          "profit_share": {
+            "text": "15,000,000.00",
+            "exact": "4500000001/300"
+          },
+          "allowance_share": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "charge_share": {
+            "text": "106,666.67",
+            "exact": "320000/3"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_deducted": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "14,992,500.00",
+            "exact": "4497750001/300"
+          }
+        }
+      ]
+    }
+  ],
+  "computation": [
+    {
+      "code": "P1",
+      "share": "1/3",
+      "years": [
+        {
+          "ya": 2023,
+          "profit_share": {
+            "text": "8,000,000.00",
+            "exact": "2400000001/300"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowance_share": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "cap_a": {
+            "text": "5,333,333.34",
+            "exact": "2400000001/450"
+          },
+          "cap_b": {
+            "text": "5,333,333.34",
+            "exact": "2400000001/450"
+          },
+          "allowances_deducted": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "7,507,500.00",
+            "exact": "2252250001/300"
+          },
+          "cra": {
+            "text": "1,701,500.00",
+            "exact": "2552250001/1500"
+          },
+          "chargeable_income": {
+            "text": "5,806,000.00",
+            "exact": "2177250001/375"
+          },
+          "tax_payable": {
+            "text": "1,185,440.00",
+            "exact": "3704500002/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "2,606,000.00",
+                "exact": "977250001/375"
+              },
+              "tax": {
+                "text": "625,440.00",
+                "exact": "1954500002/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "75,075.00",
+              "exact": "2252250001/30000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        },
+        {
+          "ya": 2024,
+          "profit_share": {
+            "text": "12,000,000.01",
+            "exact": "1800000001/150"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowance_share": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "cap_a": {
+            "text": "8,000,000.00",
+            "exact": "1800000001/225"
+          },
+          "cap_b": {
+            "text": "8,000,000.00",
+            "exact": "1800000001/225"
+          },
+          "allowances_deducted": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "11,832,500.01",
+            "exact": "1774875001/150"
+          },
+          "cra": {
+            "text": "2,566,500.00",
+            "exact": "1924875001/750"
+          },
+          "chargeable_income": {
+            "text": "9,266,000.01",
+            "exact": "3474750002/375"
+          },
+          "tax_payable": {
+            "text": "2,015,840.00",
+            "exact": "6299500004/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "6,066,000.01",
+                "exact": "2274750002/375"
+              },
+              "tax": {
+                "text": "1,455,840.00",
+                "exact": "4549500004/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "118,325.00",
+              "exact": "1774875001/15000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        },
+        {
+          "ya": 2025,
+          "profit_share": {
+            "text": "15,000,000.00",
+            "exact": "4500000001/300"
+          },
+          "charge_share": {
+            "text": "106,666.67",
+            "exact": "320000/3"
+          },
+          "allowance_share": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "cap_a": {
+            "text": "10,071,111.11",
+            "exact": "1510666667/150"
+          },
+          "cap_b": {
+            "text": "10,071,111.11",
+            "exact": "1510666667/150"
+          },
+          "allowances_deducted": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "14,992,500.00",
+            "exact": "4497750001/300"
+          },
+          "cra": {
+            "text": "3,198,500.00",
+            "exact": "4797750001/1500"
+          },
+          "chargeable_income": {
+            "text": "11,794,000.00",
+            "exact": "4422750001/375"
+          },
+          "tax_payable": {
+            "text": "2,622,560.00",
+            "exact": "8195500002/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "8,594,000.00",
+                "exact": "3222750001/375"
+              },
+              "tax": {
+                "text": "2,062,560.00",
+                "exact": "6445500002/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "149,925.00",
+              "exact": "4497750001/30000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "P2",
+      "share": "1/3",
+      "years": [
+        {
+          "ya": 2023,
+          "profit_share": {
+            "text": "8,000,000.00",
+            "exact": "2400000001/300"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowance_share": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "cap_a": {
+            "text": "5,333,333.34",
+            "exact": "2400000001/450"
+          },
+          "cap_b": {
+            "text": "5,333,333.34",
+            "exact": "2400000001/450"
+          },
+          "allowances_deducted": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "7,507,500.00",
+            "exact": "2252250001/300"
+          },
+          "cra": {
+            "text": "1,701,500.00",
+            "exact": "2552250001/1500"
+          },
+          "chargeable_income": {
+            "text": "5,806,000.00",
+            "exact": "2177250001/375"
+          },
+          "tax_payable": {
+            "text": "1,185,440.00",
+            "exact": "3704500002/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "2,606,000.00",
+                "exact": "977250001/375"
+              },
+              "tax": {
+                "text": "625,440.00",
+                "exact": "1954500002/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "75,075.00",
+              "exact": "2252250001/30000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        },
+        {
+          "ya": 2024,
+          "profit_share": {
+            "text": "12,000,000.01",
+            "exact": "1800000001/150"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowance_share": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "cap_a": {
+            "text": "8,000,000.00",
+            "exact": "1800000001/225"
+          },
+          "cap_b": {
+            "text": "8,000,000.00",
+            "exact": "1800000001/225"
+          },
+          "allowances_deducted": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "11,832,500.01",
+            "exact": "1774875001/150"
+          },
+          "cra": {
+            "text": "2,566,500.00",
+            "exact": "1924875001/750"
+          },
+          "chargeable_income": {
+            "text": "9,266,000.01",
+            "exact": "3474750002/375"
+          },
+          "tax_payable": {
+            "text": "2,015,840.00",
+            "exact": "6299500004/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "6,066,000.01",
+                "exact": "2274750002/375"
+              },
+              "tax": {
+                "text": "1,455,840.00",
+                "exact": "4549500004/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "118,325.00",
+              "exact": "1774875001/15000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        },
+        {
+          "ya": 2025,
+          "profit_share": {
+            "text": "15,000,000.00",
+            "exact": "4500000001/300"
+          },
+          "charge_share": {
+            "text": "106,666.67",
+            "exact": "320000/3"
+          },
+          "allowance_share": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "cap_a": {
+            "text": "10,071,111.11",
+            "exact": "1510666667/150"
+          },
+          "cap_b": {
+            "text": "10,071,111.11",
+            "exact": "1510666667/150"
+          },
+          "allowances_deducted": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "14,992,500.00",
+            "exact": "4497750001/300"
+          },
+          "cra": {
+            "text": "3,198,500.00",
+            "exact": "4797750001/1500"
+          },
+          "chargeable_income": {
+            "text": "11,794,000.00",
+            "exact": "4422750001/375"
+          },
+          "tax_payable": {
+            "text": "2,622,560.00",
+            "exact": "8195500002/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "8,594,000.00",
+                "exact": "3222750001/375"
+              },
+              "tax": {
+                "text": "2,062,560.00",
+                "exact": "6445500002/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "149,925.00",
+              "exact": "4497750001/30000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "P3",
+      "share": "1/3",
+      "years": [
+        {
+          "ya": 2023,
+          "profit_share": {
+            "text": "8,000,000.00",
+            "exact": "2400000001/300"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowance_share": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "cap_a": {
+            "text": "5,333,333.34",
+            "exact": "2400000001/450"
+          },
+          "cap_b": {
+            "text": "5,333,333.34",
+            "exact": "2400000001/450"
+          },
+          "allowances_deducted": {
+            "text": "492,500.00",
+            "exact": "492500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "7,507,500.00",
+            "exact": "2252250001/300"
+          },
+          "cra": {
+            "text": "1,701,500.00",
+            "exact": "2552250001/1500"
+          },
+          "chargeable_income": {
+            "text": "5,806,000.00",
+            "exact": "2177250001/375"
+          },
+          "tax_payable": {
+            "text": "1,185,440.00",
+            "exact": "3704500002/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "2,606,000.00",
+                "exact": "977250001/375"
+              },
+              "tax": {
+                "text": "625,440.00",
+                "exact": "1954500002/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "75,075.00",
+              "exact": "2252250001/30000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        },
+        {
+          "ya": 2024,
+          "profit_share": {
+            "text": "12,000,000.01",
+            "exact": "1800000001/150"
+          },
+          "charge_share": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowance_share": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "cap_a": {
+            "text": "8,000,000.00",
+            "exact": "1800000001/225"
+          },
+          "cap_b": {
+            "text": "8,000,000.00",
+            "exact": "1800000001/225"
+          },
+          "allowances_deducted": {
+            "text": "167,500.00",
+            "exact": "167500"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "11,832,500.01",
+            "exact": "1774875001/150"
+          },
+          "cra": {
+            "text": "2,566,500.00",
+            "exact": "1924875001/750"
+          },
+          "chargeable_income": {
+            "text": "9,266,000.01",
+            "exact": "3474750002/375"
+          },
+          "tax_payable": {
+            "text": "2,015,840.00",
+            "exact": "6299500004/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "6,066,000.01",
+                "exact": "2274750002/375"
+              },
+              "tax": {
+                "text": "1,455,840.00",
+                "exact": "4549500004/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "118,325.00",
+              "exact": "1774875001/15000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        },
+        {
+          "ya": 2025,
+          "profit_share": {
+            "text": "15,000,000.00",
+            "exact": "4500000001/300"
+          },
+          "charge_share": {
+            "text": "106,666.67",
+            "exact": "320000/3"
+          },
+          "allowance_share": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "brought_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "allowances_due": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "cap_a": {
+            "text": "10,071,111.11",
+            "exact": "1510666667/150"
+          },
+          "cap_b": {
+            "text": "10,071,111.11",
+            "exact": "1510666667/150"
+          },
+          "allowances_deducted": {
+            "text": "114,166.67",
+            "exact": "342500/3"
+          },
+          "carried_forward": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "other_income": {
+            "text": "0.00",
+            "exact": "0"
+          },
+          "total_income": {
+            "text": "14,992,500.00",
+            "exact": "4497750001/300"
+          },
+          "cra": {
+            "text": "3,198,500.00",
+            "exact": "4797750001/1500"
+          },
+          "chargeable_income": {
+            "text": "11,794,000.00",
+            "exact": "4422750001/375"
+          },
+          "tax_payable": {
+            "text": "2,622,560.00",
+            "exact": "8195500002/3125"
+          },
+          "bands": [
+            {
+              "row": "OL-012",
+              "rate": "7%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "21,000.00",
+                "exact": "21000"
+              }
+            },
+            {
+              "row": "OL-013",
+              "rate": "11%",
+              "amount_taxed": {
+                "text": "300,000.00",
+                "exact": "300000"
+              },
+              "tax": {
+                "text": "33,000.00",
+                "exact": "33000"
+              }
+            },
+            {
+              "row": "OL-014",
+              "rate": "15%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "75,000.00",
+                "exact": "75000"
+              }
+            },
+            {
+              "row": "OL-015",
+              "rate": "19%",
+              "amount_taxed": {
+                "text": "500,000.00",
+                "exact": "500000"
+              },
+              "tax": {
+                "text": "95,000.00",
+                "exact": "95000"
+              }
+            },
+            {
+              "row": "OL-016",
+              "rate": "21%",
+              "amount_taxed": {
+                "text": "1,600,000.00",
+                "exact": "1600000"
+              },
+              "tax": {
+                "text": "336,000.00",
+                "exact": "336000"
+              }
+            },
+            {
+              "row": "OL-017",
+              "rate": "24%",
+              "amount_taxed": {
+                "text": "8,594,000.00",
+                "exact": "3222750001/375"
+              },
+              "tax": {
+                "text": "2,062,560.00",
+                "exact": "6445500002/3125"
+              }
+            }
+          ],
+          "minimum_tax": {
+            "rate": "1%",
+            "amount": {
+              "text": "149,925.00",
+              "exact": "4497750001/30000"
+            },
+            "binds": false
+          },
+          "rows": [
+            "OL-001",
+            "OL-119",
+            "OL-122",
+            "OL-123",
+            "OL-125",
+            "OL-128",
+            "OL-006",
+            "OL-007",
+            "OL-012",
+            "OL-013",
+            "OL-014",
+            "OL-015",
+            "OL-016",
+            "OL-017",
+            "OL-018"
+          ]
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "2023": {
+      "adjusted_profit": {
+        "text": "24,000,000.01",
+        "exact": "2400000001/100"
+      },
+      "charges": {
+        "text": "0.00",
+        "exact": "0"
+      },
+      "allowances": {
+        "text": "1,477,500.00",
+        "exact": "1477500"
+      },
+      "other_income": {
+        "text": "0.00",
+        "exact": "0"
+      },
+      "total_income": {
+        "text": "22,522,500.01",
+        "exact": "2252250001/100"
+      },
+      "tax_payable": {
+        "text": "3,556,320.00",
+        "exact": "11113500006/3125"
+      }
+    },
+    "2024": {
+      "adjusted_profit": {
+        "text": "36,000,000.02",
+        "exact": "1800000001/50"
+      },
+      "charges": {
+        "text": "0.00",
+        "exact": "0"
+      },
+      "allowances": {
+        "text": "502,500.00",
+        "exact": "502500"
+      },
+      "other_income": {
+        "text": "0.00",
+        "exact": "0"
+      },
+      "total_income": {
+        "text": "35,497,500.02",
+        "exact": "1774875001/50"
+      },
+      "tax_payable": {
+        "text": "6,047,520.00",
+        "exact": "18898500012/3125"
+      }
+    },
+    "2025": {
+      "adjusted_profit": {
+        "text": "45,000,000.01",
+        "exact": "4500000001/100"
+      },
+      "charges": {
+        "text": "320,000.00",
+        "exact": "320000"
+      },
+      "allowances": {
+        "text": "342,500.00",
+        "exact": "342500"
+      },
+      "other_income": {
+        "text": "0.00",
+        "exact": "0"
+      },
+      "total_income": {
+        "text": "44,977,500.01",
+        "exact": "4497750001/100"
+      },
+      "tax_payable": {
+        "text": "7,867,680.00",
+        "exact": "24586500006/3125"
+      }
+    }
+  },
+  "reconciliation": {
+    "2023": [
+      {
+        "line": "profit_share",
+        "sum_of_rounded_partner_lines": "24,000,000.00",
+        "rounded_total": "24,000,000.01",
+        "difference": "+0.01"
+      },
+      {
+        "line": "total_income",
+        "sum_of_rounded_partner_lines": "22,522,500.00",
+        "rounded_total": "22,522,500.01",
+        "difference": "+0.01"
+      }
+    ],
+    "2024": [
+      {
+        "line": "profit_share",
+        "sum_of_rounded_partner_lines": "36,000,000.03",
+        "rounded_total": "36,000,000.02",
+        "difference": "-0.01"
+      },
+      {
+        "line": "total_income",
+        "sum_of_rounded_partner_lines": "35,497,500.03",
+        "rounded_total": "35,497,500.02",
+        "difference": "-0.01"
+      }
+    ],
+    "2025": [
+      {
+        "line": "profit_share",
+        "sum_of_rounded_partner_lines": "45,000,000.00",
+        "rounded_total": "45,000,000.01",
+        "difference": "+0.01"
+      },
+      {
+        "line": "charge_share",
+        "sum_of_rounded_partner_lines": "320,000.01",
+        "rounded_total": "320,000.00",
+        "difference": "-0.01"
+      },
+      {
+        "line": "allowance_share",
+        "sum_of_rounded_partner_lines": "342,500.01",
+        "rounded_total": "342,500.00",
+        "difference": "-0.01"
+      },
+      {
+        "line": "total_income",
+        "sum_of_rounded_partner_lines": "44,977,500.00",
+        "rounded_total": "44,977,500.01",
+        "difference": "+0.01"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "path": "inputs.entity",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.years_of_assessment",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.commencement_date",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.agro_allied_or_manufacturing",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[1].start",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[1].end",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[1].adjusted_profit",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[2].start",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[2].end",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[2].adjusted_profit",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[3].start",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[3].end",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[3].adjusted_profit",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[1].share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[1].no_other_income",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[1].salary_and_interest_on_capital_nil",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[1].employment_income_at_or_below_minimum_wage",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[2].share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[2].no_other_income",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[2].salary_and_interest_on_capital_nil",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[2].employment_income_at_or_below_minimum_wage",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[3].share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[3].no_other_income",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[3].salary_and_interest_on_capital_nil",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[3].employment_income_at_or_below_minimum_wage",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].class_row",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].cost",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].date_incurred",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].date_first_used",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].business_use_share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].connected_seller",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].disposal.disposal_date",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].disposal.disposal_value",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].class_row",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].cost",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].date_incurred",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].date_first_used",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].business_use_share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].connected_seller",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].disposal",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].class_row",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].cost",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].date_incurred",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].date_first_used",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].business_use_share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].connected_seller",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].disposal",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    }
+  ],
+  "for_the_accountant": {
+    "assumptions_applied": [
+      "Assumption OL-128=agreed-share applied: allowances and charges allocated by the agreed profit share; for the accountant to confirm"
+    ],
+    "open_rows_relied_on": [
+      {
+        "row": "OL-128",
+        "status": "OPEN",
+        "rule": "Partnership allowances and charges allocated to the partners by the agreed profit share"
+      }
+    ]
+  }
+}

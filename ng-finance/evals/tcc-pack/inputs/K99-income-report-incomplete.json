@@ -1,0 +1,239 @@
+{
+  "status": "INCOMPLETE",
+  "client_code": "K99",
+  "client_name": "Kestrel Weaving (synthetic)",
+  "stop": {
+    "code": "S12",
+    "reason": "allocating allowances and charges by the agreed share is not in the law text (OL-128 OPEN): run with --assume OL-128=agreed-share",
+    "ref": "OL-128",
+    "step": "h",
+    "step_name": "allocation to partners",
+    "passed": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g"
+    ]
+  },
+  "message": "No tax figures are given.",
+  "provenance": [
+    {
+      "path": "inputs.entity",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.years_of_assessment",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.commencement_date",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.agro_allied_or_manufacturing",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[1].start",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[1].end",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[1].adjusted_profit",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[2].start",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[2].end",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[2].adjusted_profit",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[3].start",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[3].end",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.accounting_periods[3].adjusted_profit",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[1].share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[1].no_other_income",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[1].salary_and_interest_on_capital_nil",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[1].employment_income_at_or_below_minimum_wage",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[2].share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[2].no_other_income",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[2].salary_and_interest_on_capital_nil",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.partners[2].employment_income_at_or_below_minimum_wage",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].class_row",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].cost",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].date_incurred",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].date_first_used",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].business_use_share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].connected_seller",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].disposal.disposal_date",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[1].disposal.disposal_value",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].class_row",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].cost",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].date_incurred",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].date_first_used",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].business_use_share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].connected_seller",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[2].disposal",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].class_row",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].cost",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].date_incurred",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].date_first_used",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].business_use_share",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].connected_seller",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    {
+      "path": "inputs.assets[3].disposal",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    }
+  ]
+}

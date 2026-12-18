@@ -1,0 +1,279 @@
+{
+  "client_code": "K97",
+  "client_name": "Ibis Crafts (synthetic)",
+  "inputs": {
+    "entity": {
+      "value": "partnership",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    "years_of_assessment": {
+      "value": [2023, 2024, 2025],
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    "commencement_date": {
+      "value": "2023-05-15",
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    "agro_allied_or_manufacturing": {
+      "value": false,
+      "supplied_by": "synthetic",
+      "date": "2026-10-22"
+    },
+    "accounting_periods": [
+      {
+        "period": 1,
+        "start": {
+          "value": "2023-05-15",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "end": {
+          "value": "2023-12-31",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "adjusted_profit": {
+          "value": 24000000.01,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        }
+      },
+      {
+        "period": 2,
+        "start": {
+          "value": "2024-01-01",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "end": {
+          "value": "2024-12-31",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "adjusted_profit": {
+          "value": 36000000.02,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        }
+      },
+      {
+        "period": 3,
+        "start": {
+          "value": "2025-01-01",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "end": {
+          "value": "2025-12-31",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "adjusted_profit": {
+          "value": 45000000.01,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        }
+      }
+    ],
+    "partners": [
+      {
+        "code": "P1",
+        "share": {
+          "value": "1/3",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "no_other_income": {
+          "value": true,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "salary_and_interest_on_capital_nil": {
+          "value": true,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "employment_income_at_or_below_minimum_wage": {
+          "value": false,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        }
+      },
+      {
+        "code": "P2",
+        "share": {
+          "value": "1/3",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "no_other_income": {
+          "value": true,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "salary_and_interest_on_capital_nil": {
+          "value": true,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "employment_income_at_or_below_minimum_wage": {
+          "value": false,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        }
+      },
+      {
+        "code": "P3",
+        "share": {
+          "value": "1/3",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "no_other_income": {
+          "value": true,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "salary_and_interest_on_capital_nil": {
+          "value": true,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "employment_income_at_or_below_minimum_wage": {
+          "value": false,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        }
+      }
+    ],
+    "assets": [
+      {
+        "id": "A1",
+        "description": "plant",
+        "class_row": {
+          "value": "OL-107",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "cost": {
+          "value": 2000000,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "date_incurred": {
+          "value": "2023-05-20",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "date_first_used": {
+          "value": "2023-05-25",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "business_use_share": {
+          "value": "1",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "connected_seller": {
+          "value": false,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "disposal": {
+          "disposal_date": {
+            "value": "2025-06-30",
+            "supplied_by": "synthetic",
+            "date": "2026-10-22"
+          },
+          "disposal_value": {
+            "value": 1600000,
+            "supplied_by": "synthetic",
+            "date": "2026-10-22"
+          }
+        }
+      },
+      {
+        "id": "A2",
+        "description": "motor vehicle",
+        "class_row": {
+          "value": "OL-110",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "cost": {
+          "value": 3000000,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "date_incurred": {
+          "value": "2023-08-01",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "date_first_used": {
+          "value": "2023-08-01",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "business_use_share": {
+          "value": "2/3",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "connected_seller": {
+          "value": false,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "disposal": {
+          "value": null,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        }
+      },
+      {
+        "id": "A3",
+        "description": "furniture and fittings",
+        "class_row": {
+          "value": "OL-109",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "cost": {
+          "value": 500000,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "date_incurred": {
+          "value": "2023-05-02",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "date_first_used": {
+          "value": "2023-05-15",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "business_use_share": {
+          "value": "1",
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "connected_seller": {
+          "value": false,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        },
+        "disposal": {
+          "value": null,
+          "supplied_by": "synthetic",
+          "date": "2026-10-22"
+        }
+      }
+    ]
+  }
+}

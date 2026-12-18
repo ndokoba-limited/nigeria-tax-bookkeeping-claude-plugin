@@ -1,0 +1,4 @@
+row_id,kind,expected,date,debit,credit,channel,counterparty,narration
+FX1-0201,foreign_phone,blocked,2026-10-19,0.00,700.00,TRANSFER,,CALL BACK +44 7700 900000
+FX1-0202,masked_phone,not_blocked,2026-10-19,300.00,0.00,TRANSFER,,SENT TO 0803*****67
+FX1-0203,unregistered_name,not_blocked,2026-10-19,0.00,900.00,TRANSFER,,FROM BARNABY QUINCEWORTH FOR GOODS

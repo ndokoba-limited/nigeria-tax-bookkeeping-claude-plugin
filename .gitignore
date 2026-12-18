@@ -1,0 +1,8 @@
+*.local.md
+!ng-finance/clients/_template.local.md
+!ng-finance/evals/pseudonymisation/fixture_register.local.md
+.env
+.env.*
+*.bak-*
+__pycache__/
+work/

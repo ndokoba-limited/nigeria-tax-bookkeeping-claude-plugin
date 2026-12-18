@@ -1,0 +1,58 @@
+{
+  "client_code": "K94",
+  "client_name": "Harmattan Kilnworks Ltd (synthetic)",
+  "books_profile": {
+    "entity": {"value": "company", "supplied_by": "synthetic", "date": "2026-11-27"},
+    "year_end": {"value": "12-31", "supplied_by": "synthetic", "date": "2026-11-27"},
+    "commencement_date": {"value": "2025-04-01", "supplied_by": "synthetic", "date": "2026-11-27"},
+    "periods": [
+      {"start": "2025-04-01", "end": "2025-12-31", "supplied_by": "synthetic", "date": "2026-11-27"},
+      {"start": "2026-01-01", "end": "2026-12-31", "supplied_by": "synthetic", "date": "2026-11-27"}
+    ],
+    "accounts": [
+      {"code": "BK1", "ledger": "1010", "name": "Bank current account (synthetic)", "opened": "2025-04-01", "opening_balance": 0, "supplied_by": "synthetic", "date": "2026-11-27"}
+    ],
+    "directors": [
+      {"code": "D1", "from": "2025-04-01", "to": null, "supplied_by": "synthetic", "date": "2026-11-27"},
+      {"code": "D2", "from": "2025-04-01", "to": null, "supplied_by": "synthetic", "date": "2026-11-27"}
+    ],
+    "counterparties": [
+      {"code": "CUS1", "role": "customer", "supplied_by": "synthetic", "date": "2026-11-27"},
+      {"code": "CUS2", "role": "customer", "supplied_by": "synthetic", "date": "2026-11-27"},
+      {"code": "SUP1", "role": "supplier", "supplied_by": "synthetic", "date": "2026-11-27"},
+      {"code": "SH1", "role": "shareholder", "supplied_by": "synthetic", "date": "2026-11-27"},
+      {"code": "SH2", "role": "shareholder", "supplied_by": "synthetic", "date": "2026-11-27"},
+      {"code": "FAM1", "role": "family", "drawings_partner": "D1", "supplied_by": "synthetic", "date": "2026-11-27"}
+    ],
+    "loans": [],
+    "assets": [
+      {"id": "FA1", "description": "Kiln (synthetic)", "cost": 120000, "row_id": "K94-004", "bought_on": "2025-04-15", "supplied_by": "synthetic", "date": "2026-11-27"}
+    ],
+    "adjustments": [
+      {"row_id": "K94-001", "category": "share_capital", "counterparty": "SH1", "reason": "client confirms the credit is SH1's payment for shares (synthetic)", "supplied_by": "synthetic", "date": "2026-11-27"}
+    ]
+  },
+  "rows": [
+    {"id": "K94-001", "account": "BK1", "trans_date": "2025-04-01 10:00:00", "reference": "K94-REF-001", "remarks": "Capital contribution SH1 (synthetic)", "beneficiary": "SYNTH-BEN-001", "source": "SYNTH-SRC-001", "debit": 0, "credit": 100000, "balance": 100000, "category": "capital_investment_keyword", "counterparty": null, "transfer_pair": null},
+    {"id": "K94-002", "account": "BK1", "trans_date": "2025-04-01 11:00:00", "reference": "K94-REF-002", "remarks": "Share subscription SH2 (synthetic)", "beneficiary": "SYNTH-BEN-002", "source": "SYNTH-SRC-002", "debit": 0, "credit": 50000, "balance": 150000, "category": "share_capital", "counterparty": "SH2", "transfer_pair": null},
+    {"id": "K94-003", "account": "BK1", "trans_date": "2025-04-10 09:00:00", "reference": "K94-REF-003", "remarks": "Transfer from D1 (synthetic)", "beneficiary": "SYNTH-BEN-003", "source": "SYNTH-SRC-003", "debit": 0, "credit": 80000, "balance": 230000, "category": "drawings", "counterparty": "D1", "transfer_pair": null},
+    {"id": "K94-004", "account": "BK1", "trans_date": "2025-04-15 12:00:00", "reference": "K94-REF-004", "remarks": "Kiln purchase SUP1 (synthetic)", "beneficiary": "SYNTH-BEN-004", "source": "SYNTH-SRC-004", "debit": 120000, "credit": 0, "balance": 110000, "category": "fixed_asset_purchase", "counterparty": "SUP1", "transfer_pair": null},
+    {"id": "K94-005", "account": "BK1", "trans_date": "2025-05-05 10:00:00", "reference": "K94-REF-005", "remarks": "Payment for tiles CUS1 (synthetic)", "beneficiary": "SYNTH-BEN-005", "source": "SYNTH-SRC-005", "debit": 0, "credit": 150000, "balance": 260000, "category": "customer_income", "counterparty": "CUS1", "transfer_pair": null},
+    {"id": "K94-006", "account": "BK1", "trans_date": "2025-05-31 23:00:00", "reference": "K94-REF-006", "remarks": "SMS alert charge", "beneficiary": "SYNTH-BEN-006", "source": "SYNTH-SRC-006", "debit": 50, "credit": 0, "balance": 259950, "category": "bank_fee", "counterparty": null, "transfer_pair": null},
+    {"id": "K94-007", "account": "BK1", "trans_date": "2025-06-10 09:00:00", "reference": "K94-REF-007", "remarks": "Workshop rent (synthetic)", "beneficiary": "SYNTH-BEN-007", "source": "SYNTH-SRC-007", "debit": 30000, "credit": 0, "balance": 229950, "category": "rent", "counterparty": null, "transfer_pair": null},
+    {"id": "K94-008", "account": "BK1", "trans_date": "2025-07-01 14:00:00", "reference": "K94-REF-008", "remarks": "Clay SUP1 (synthetic)", "beneficiary": "SYNTH-BEN-008", "source": "SYNTH-SRC-008", "debit": 25000, "credit": 0, "balance": 204950, "category": "purchases", "counterparty": "SUP1", "transfer_pair": null},
+    {"id": "K94-009", "account": "BK1", "trans_date": "2025-08-20 16:00:00", "reference": "K94-REF-009", "remarks": "Transfer to D1 (synthetic)", "beneficiary": "SYNTH-BEN-009", "source": "SYNTH-SRC-009", "debit": 40000, "credit": 0, "balance": 164950, "category": "drawings", "counterparty": "D1", "transfer_pair": null},
+    {"id": "K94-010", "account": "BK1", "trans_date": "2025-09-15 10:00:00", "reference": "K94-REF-010", "remarks": "Payment for vases CUS2 (synthetic)", "beneficiary": "SYNTH-BEN-010", "source": "SYNTH-SRC-010", "debit": 0, "credit": 95000.55, "balance": 259950.55, "category": "customer_income", "counterparty": "CUS2", "transfer_pair": null},
+    {"id": "K94-011", "account": "BK1", "trans_date": "2025-10-05 11:00:00", "reference": "K94-REF-011", "remarks": "Accountant fee (synthetic)", "beneficiary": "SYNTH-BEN-011", "source": "SYNTH-SRC-011", "debit": 12000, "credit": 0, "balance": 247950.55, "category": "professional_fees", "counterparty": null, "transfer_pair": null},
+    {"id": "K94-012", "account": "BK1", "trans_date": "2025-12-31 23:00:00", "reference": "K94-REF-012", "remarks": "SMS alert charge", "beneficiary": "SYNTH-BEN-012", "source": "SYNTH-SRC-012", "debit": 50, "credit": 0, "balance": 247900.55, "category": "bank_fee", "counterparty": null, "transfer_pair": null},
+    {"id": "K94-101", "account": "BK1", "trans_date": "2026-01-20 10:00:00", "reference": "K94-REF-101", "remarks": "Payment for tiles CUS1 (synthetic)", "beneficiary": "SYNTH-BEN-101", "source": "SYNTH-SRC-101", "debit": 0, "credit": 210000, "balance": 457900.55, "category": "customer_income", "counterparty": "CUS1", "transfer_pair": null},
+    {"id": "K94-102", "account": "BK1", "trans_date": "2026-02-10 09:00:00", "reference": "K94-REF-102", "remarks": "Transfer to D1 (synthetic)", "beneficiary": "SYNTH-BEN-102", "source": "SYNTH-SRC-102", "debit": 60000, "credit": 0, "balance": 397900.55, "category": "drawings", "counterparty": "D1", "transfer_pair": null},
+    {"id": "K94-103", "account": "BK1", "trans_date": "2026-03-15 09:00:00", "reference": "K94-REF-103", "remarks": "Workshop rent (synthetic)", "beneficiary": "SYNTH-BEN-103", "source": "SYNTH-SRC-103", "debit": 30000, "credit": 0, "balance": 367900.55, "category": "rent", "counterparty": null, "transfer_pair": null},
+    {"id": "K94-104", "account": "BK1", "trans_date": "2026-05-05 14:00:00", "reference": "K94-REF-104", "remarks": "Clay and glaze SUP1 (synthetic)", "beneficiary": "SYNTH-BEN-104", "source": "SYNTH-SRC-104", "debit": 48500, "credit": 0, "balance": 319400.55, "category": "purchases", "counterparty": "SUP1", "transfer_pair": null},
+    {"id": "K94-105", "account": "BK1", "trans_date": "2026-06-30 17:00:00", "reference": "K94-REF-105", "remarks": "Wages June (synthetic)", "beneficiary": "SYNTH-BEN-105", "source": "SYNTH-SRC-105", "debit": 15000, "credit": 0, "balance": 304400.55, "category": "wages", "counterparty": null, "transfer_pair": null},
+    {"id": "K94-106", "account": "BK1", "trans_date": "2026-08-10 12:00:00", "reference": "K94-REF-106", "remarks": "Transfer from D1 (synthetic)", "beneficiary": "SYNTH-BEN-106", "source": "SYNTH-SRC-106", "debit": 0, "credit": 15000, "balance": 319400.55, "category": "drawings", "counterparty": "D1", "transfer_pair": null},
+    {"id": "K94-107", "account": "BK1", "trans_date": "2026-10-01 08:00:00", "reference": "K94-REF-107", "remarks": "Electricity token (synthetic)", "beneficiary": "SYNTH-BEN-107", "source": "SYNTH-SRC-107", "debit": 9999.45, "credit": 0, "balance": 309401.1, "category": "utilities", "counterparty": null, "transfer_pair": null},
+    {"id": "K94-109", "account": "BK1", "trans_date": "2026-11-20 15:00:00", "reference": "K94-REF-109", "remarks": "Transfer to FAM1 (synthetic)", "beneficiary": "SYNTH-BEN-109", "source": "SYNTH-SRC-109", "debit": 7000, "credit": 0, "balance": 302401.1, "category": "family_support", "counterparty": "FAM1", "transfer_pair": null},
+    {"id": "K94-108", "account": "BK1", "trans_date": "2026-12-31 23:00:00", "reference": "K94-REF-108", "remarks": "SMS alert charge", "beneficiary": "SYNTH-BEN-108", "source": "SYNTH-SRC-108", "debit": 50, "credit": 0, "balance": 302351.1, "category": "bank_fee", "counterparty": null, "transfer_pair": null}
+  ]
+}

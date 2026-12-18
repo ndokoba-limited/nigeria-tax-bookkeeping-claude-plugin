@@ -1,0 +1,11 @@
+{
+  "client_code": "K99",
+  "entity": "company",
+  "year_of_assessment": 2026,
+  "inputs": {
+    "gross_turnover": {"value": 20000000, "supplied_by": "synthetic", "date": "2026-10-22", "note": "net of equity contributions"},
+    "taxable_supplies_calendar_year": {"value": 30000000, "calendar_year": 2025, "supplied_by": "synthetic", "date": "2026-10-22", "note": "capital-asset and business-disposal sales removed"},
+    "total_fixed_assets": {"value": 80000000, "supplied_by": "synthetic", "date": "2026-10-22"},
+    "professional_services": {"value": false, "supplied_by": "synthetic", "date": "2026-10-22"}
+  }
+}

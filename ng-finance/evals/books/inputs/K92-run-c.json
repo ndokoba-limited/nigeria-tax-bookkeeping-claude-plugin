@@ -1,0 +1,70 @@
+{
+  "client_code": "K92",
+  "client_name": "Savanna Clayworks (synthetic)",
+  "books_profile": {
+    "entity": {"value": "partnership", "supplied_by": "synthetic", "date": "2026-11-05"},
+    "year_end": {"value": "12-31", "supplied_by": "synthetic", "date": "2026-11-05"},
+    "commencement_date": {"value": "2024-03-01", "supplied_by": "synthetic", "date": "2026-11-05"},
+    "periods": [
+      {"start": "2024-03-01", "end": "2024-12-31", "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"start": "2025-01-01", "end": "2025-12-31", "supplied_by": "synthetic", "date": "2026-11-05"}
+    ],
+    "accounts": [
+      {"code": "BK1", "ledger": "1010", "name": "Bank current account (synthetic)", "opened": "2024-03-01", "opening_balance": 40000, "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "BK2", "ledger": "1020", "name": "Payment app wallet (synthetic)", "opened": "2024-03-01", "opening_balance": 0, "supplied_by": "synthetic", "date": "2026-11-05"}
+    ],
+    "partners": [
+      {"code": "P1", "share": "1/2", "from": "2024-03-01", "to": null, "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "P2", "share": "1/2", "from": "2024-03-01", "to": null, "supplied_by": "synthetic", "date": "2026-11-05"}
+    ],
+    "counterparties": [
+      {"code": "CUS1", "role": "customer", "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "SUP1", "role": "supplier", "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "IND1", "role": "lender", "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "BNK1", "role": "lender", "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "APP1", "role": "lender", "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "CHR1", "role": "lender", "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "GFT1", "role": "gift_giver", "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"code": "SUP2", "role": "supplier", "supplied_by": "synthetic", "date": "2026-11-05"}
+    ],
+    "loans": [],
+    "assets": [],
+    "adjustments": [],
+    "opening_debts": [
+      {"id": "OD1", "counterparty": "IND1", "opening_basis": "confirmed", "amount": 30000, "ledger": "2111", "repayments": [{"row_id": "K92-003", "interest": 0}, {"row_id": "K92-103", "interest": 0}], "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"id": "OD2", "counterparty": "BNK1", "opening_basis": "confirmed", "amount": 100000, "ledger": "2112", "repayments": [{"row_id": "K92-002", "interest": 2500}, {"row_id": "K92-011", "interest": 2000}, {"row_id": "K92-105", "interest": 1500}], "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"id": "OD3", "counterparty": "APP1", "opening_basis": "confirmed", "amount": 12000, "ledger": "2113", "repayments": [], "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"id": "OD4", "counterparty": "SUP1", "opening_basis": "confirmed", "amount": 20000, "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"id": "OD5", "counterparty": "CHR1", "opening_basis": "estimate", "amount": null, "owner_estimate": 15000, "ledger": "2114", "repayments": [{"row_id": "K92-006", "interest": 0}, {"row_id": "K92-102", "interest": 0}], "supplied_by": "synthetic", "date": "2026-11-05"},
+      {"id": "OD6", "counterparty": "SUP2", "opening_basis": "estimate", "amount": null, "owner_estimate": 10000, "supplied_by": "synthetic", "date": "2026-11-05"}
+    ]
+  },
+  "rows": [
+    {"id": "K92-001", "account": "BK1", "trans_date": "2024-03-05 10:00:00", "reference": "K92-REF-001", "remarks": "Payment for pots CUS1 (synthetic)", "beneficiary": "SYNTH-BEN-001", "source": "SYNTH-SRC-001", "debit": 0, "credit": 50000, "balance": 90000, "category": "customer_income", "counterparty": "CUS1", "transfer_pair": null},
+    {"id": "K92-002", "account": "BK1", "trans_date": "2024-03-20 09:00:00", "reference": "K92-REF-002", "remarks": "Loan repayment BNK1 (synthetic)", "beneficiary": "SYNTH-BEN-002", "source": "SYNTH-SRC-002", "debit": 12500, "credit": 0, "balance": 77500, "category": "loan_repayment", "counterparty": "BNK1", "transfer_pair": null},
+    {"id": "K92-003", "account": "BK1", "trans_date": "2024-04-02 11:00:00", "reference": "K92-REF-003", "remarks": "Transfer to IND1 (synthetic)", "beneficiary": "SYNTH-BEN-003", "source": "SYNTH-SRC-003", "debit": 8000, "credit": 0, "balance": 69500, "category": "loan_repayment", "counterparty": "IND1", "transfer_pair": null},
+    {"id": "K92-004", "account": "BK1", "trans_date": "2024-04-15 14:00:00", "reference": "K92-REF-004", "remarks": "Clay and glaze SUP1 (synthetic)", "beneficiary": "SYNTH-BEN-004", "source": "SYNTH-SRC-004", "debit": 15000, "credit": 0, "balance": 54500, "category": "purchases", "counterparty": "SUP1", "transfer_pair": null},
+    {"id": "K92-005", "account": "BK1", "trans_date": "2024-05-10 10:00:00", "reference": "K92-REF-005", "remarks": "Transfer from GFT1 (synthetic)", "beneficiary": "SYNTH-BEN-005", "source": "SYNTH-SRC-005", "debit": 0, "credit": 25000, "balance": 79500, "category": "gift_received", "counterparty": "GFT1", "transfer_pair": null},
+    {"id": "K92-006", "account": "BK1", "trans_date": "2024-05-11 12:00:00", "reference": "K92-REF-006", "remarks": "Transfer to CHR1 (synthetic)", "beneficiary": "SYNTH-BEN-006", "source": "SYNTH-SRC-006", "debit": 5000, "credit": 0, "balance": 74500, "category": "loan_repayment", "counterparty": "CHR1", "transfer_pair": null},
+    {"id": "K92-007", "account": "BK1", "trans_date": "2024-06-03 15:00:00", "reference": "K92-REF-007", "remarks": "Clay SUP1 (synthetic)", "beneficiary": "SYNTH-BEN-007", "source": "SYNTH-SRC-007", "debit": 8000, "credit": 0, "balance": 66500, "category": "purchases", "counterparty": "SUP1", "transfer_pair": null},
+    {"id": "K92-008", "account": "BK1", "trans_date": "2024-06-20 12:00:00", "reference": "K92-REF-008", "remarks": "Transfer to own wallet (synthetic)", "beneficiary": "SYNTH-BEN-008", "source": "SYNTH-SRC-008", "debit": 10000, "credit": 0, "balance": 56500, "category": "own_account_transfer", "counterparty": null, "transfer_pair": "T1"},
+    {"id": "K92-051", "account": "BK2", "trans_date": "2024-06-20 12:00:00", "reference": "K92-REF-051", "remarks": "Transfer from own bank account (synthetic)", "beneficiary": "SYNTH-BEN-051", "source": "SYNTH-SRC-051", "debit": 0, "credit": 10000, "balance": 10000, "category": "own_account_transfer", "counterparty": null, "transfer_pair": "T1"},
+    {"id": "K92-052", "account": "BK2", "trans_date": "2024-07-01 18:00:00", "reference": "K92-REF-052", "remarks": "Loan app repayment APP1 (synthetic)", "beneficiary": "SYNTH-BEN-052", "source": "SYNTH-SRC-052", "debit": 4000, "credit": 0, "balance": 6000, "category": "loan_repayment", "counterparty": "APP1", "transfer_pair": null},
+    {"id": "K92-054", "account": "BK2", "trans_date": "2024-07-10 12:00:00", "reference": "K92-REF-054", "remarks": "Payment for mugs CUS1 (synthetic)", "beneficiary": "SYNTH-BEN-054", "source": "SYNTH-SRC-054", "debit": 0, "credit": 15500, "balance": 21500, "category": "customer_income", "counterparty": "CUS1", "transfer_pair": null},
+    {"id": "K92-055", "account": "BK2", "trans_date": "2024-07-15 18:00:00", "reference": "K92-REF-055", "remarks": "Firewood SUP2 (synthetic)", "beneficiary": "SYNTH-BEN-055", "source": "SYNTH-SRC-055", "debit": 6000, "credit": 0, "balance": 15500, "category": "purchases", "counterparty": "SUP2", "transfer_pair": null},
+    {"id": "K92-053", "account": "BK2", "trans_date": "2024-08-14 18:00:00", "reference": "K92-REF-053", "remarks": "Loan app repayment APP1 (synthetic)", "beneficiary": "SYNTH-BEN-053", "source": "SYNTH-SRC-053", "debit": 2000, "credit": 0, "balance": 13500, "category": "loan_repayment", "counterparty": "APP1", "transfer_pair": null},
+    {"id": "K92-056", "account": "BK2", "trans_date": "2024-10-20 18:00:00", "reference": "K92-REF-056", "remarks": "Kiln transport SUP2 (synthetic)", "beneficiary": "SYNTH-BEN-056", "source": "SYNTH-SRC-056", "debit": 7000, "credit": 0, "balance": 6500, "category": "transport", "counterparty": "SUP2", "transfer_pair": null},
+    {"id": "K92-009", "account": "BK1", "trans_date": "2024-09-09 16:00:00", "reference": "K92-REF-009", "remarks": "Cash withdrawal ATM (synthetic)", "beneficiary": "SYNTH-BEN-009", "source": "SYNTH-SRC-009", "debit": 6000, "credit": 0, "balance": 50500, "category": "uncategorized", "counterparty": null, "transfer_pair": null},
+    {"id": "K92-010", "account": "BK1", "trans_date": "2024-10-10 08:00:00", "reference": "K92-REF-010", "remarks": "Kiln shed rent (synthetic)", "beneficiary": "SYNTH-BEN-010", "source": "SYNTH-SRC-010", "debit": 7000, "credit": 0, "balance": 43500, "category": "rent", "counterparty": null, "transfer_pair": null},
+    {"id": "K92-011", "account": "BK1", "trans_date": "2024-11-05 09:00:00", "reference": "K92-REF-011", "remarks": "Loan repayment BNK1 (synthetic)", "beneficiary": "SYNTH-BEN-011", "source": "SYNTH-SRC-011", "debit": 12500, "credit": 0, "balance": 31000, "category": "loan_repayment", "counterparty": "BNK1", "transfer_pair": null},
+    {"id": "K92-012", "account": "BK1", "trans_date": "2024-12-31 23:00:00", "reference": "K92-REF-012", "remarks": "SMS alert charge", "beneficiary": "SYNTH-BEN-012", "source": "SYNTH-SRC-012", "debit": 50, "credit": 0, "balance": 30950, "category": "bank_fee", "counterparty": null, "transfer_pair": null},
+    {"id": "K92-101", "account": "BK1", "trans_date": "2025-02-03 10:00:00", "reference": "K92-REF-101", "remarks": "Payment for vases CUS1 (synthetic)", "beneficiary": "SYNTH-BEN-101", "source": "SYNTH-SRC-101", "debit": 0, "credit": 60000, "balance": 90950, "category": "customer_income", "counterparty": "CUS1", "transfer_pair": null},
+    {"id": "K92-102", "account": "BK1", "trans_date": "2025-03-20 12:00:00", "reference": "K92-REF-102", "remarks": "Transfer to CHR1 (synthetic)", "beneficiary": "SYNTH-BEN-102", "source": "SYNTH-SRC-102", "debit": 4000, "credit": 0, "balance": 86950, "category": "loan_repayment", "counterparty": "CHR1", "transfer_pair": null},
+    {"id": "K92-103", "account": "BK1", "trans_date": "2025-04-14 11:00:00", "reference": "K92-REF-103", "remarks": "Transfer to IND1 (synthetic)", "beneficiary": "SYNTH-BEN-103", "source": "SYNTH-SRC-103", "debit": 12000, "credit": 0, "balance": 74950, "category": "loan_repayment", "counterparty": "IND1", "transfer_pair": null},
+    {"id": "K92-104", "account": "BK1", "trans_date": "2025-05-05 14:00:00", "reference": "K92-REF-104", "remarks": "Clay SUP1 (synthetic)", "beneficiary": "SYNTH-BEN-104", "source": "SYNTH-SRC-104", "debit": 9000, "credit": 0, "balance": 65950, "category": "purchases", "counterparty": "SUP1", "transfer_pair": null},
+    {"id": "K92-152", "account": "BK2", "trans_date": "2025-05-12 18:00:00", "reference": "K92-REF-152", "remarks": "Firewood SUP2 (synthetic)", "beneficiary": "SYNTH-BEN-152", "source": "SYNTH-SRC-152", "debit": 2500, "credit": 0, "balance": 4000, "category": "purchases", "counterparty": "SUP2", "transfer_pair": null},
+    {"id": "K92-151", "account": "BK2", "trans_date": "2025-06-10 18:00:00", "reference": "K92-REF-151", "remarks": "Loan app repayment APP1 (synthetic)", "beneficiary": "SYNTH-BEN-151", "source": "SYNTH-SRC-151", "debit": 3000, "credit": 0, "balance": 1000, "category": "loan_repayment", "counterparty": "APP1", "transfer_pair": null},
+    {"id": "K92-105", "account": "BK1", "trans_date": "2025-07-21 09:00:00", "reference": "K92-REF-105", "remarks": "Loan repayment BNK1 (synthetic)", "beneficiary": "SYNTH-BEN-105", "source": "SYNTH-SRC-105", "debit": 25000, "credit": 0, "balance": 40950, "category": "loan_repayment", "counterparty": "BNK1", "transfer_pair": null},
+    {"id": "K92-106", "account": "BK1", "trans_date": "2025-12-31 23:00:00", "reference": "K92-REF-106", "remarks": "SMS alert charge", "beneficiary": "SYNTH-BEN-106", "source": "SYNTH-SRC-106", "debit": 50, "credit": 0, "balance": 40900, "category": "bank_fee", "counterparty": null, "transfer_pair": null}
+  ]
+}
