@@ -4,6 +4,8 @@ How the plugin fits together: [ARCHITECTURE.md](ARCHITECTURE.md)
 
 Plain-language definitions, and why client data is pseudonymised: [GLOSSARY.md](GLOSSARY.md)
 
+Want your bank added, or want to help? You never need to share a real statement: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Executive Summary
 Get your books ready for the 2027 filing season under the Nigeria Tax Act 2025. ng-finance is a Claude plugin that turns Nigerian bank and wallet statements into cash-basis books an accountant can review: cash book, journal, ledgers, trial balance, profit and loss, statement of financial position and a monthly cash flow for lenders. It reads Moniepoint, GTBank, Stanbic IBTC and Access Bank statements, and stops with a coded reason instead of guessing when the data does not add up. Tax thresholds come from reference tables checked against the gazetted Acts, never from memory. Next: 2026-law tax computation and a beta for more banks.
 
