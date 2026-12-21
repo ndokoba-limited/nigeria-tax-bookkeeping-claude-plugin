@@ -37,7 +37,7 @@ Python scripts do the arithmetic and Claude runs and explains them. Each stateme
 
 ## Next Steps
 - Next build: 2026-law tax computation. Today the tax computation covers a partnership under the old law, years 2023 to 2025.
-- Beta invitation: we are profiling more banks. To try the plugin or ask for your bank, email hello@ndokobalimited.com.
+- Beta invitation: we are profiling more banks. To try the plugin or ask for your bank, open an issue on this repo.
 - Limits to know: the books are cash-basis, built from statements, so unpaid invoices, stock and accruals are not captured. The books bridge has been run on invented Moniepoint and Stanbic files only, so a real GTBank or Access export should be checked locally first. This is not tax advice. Nothing goes to a tax authority without a licensed accountant's sign-off.
 
 Layout and conventions adapted from Anthropic's finance plugin (knowledge-work-plugins, finance/ 1.3.0, commit bc8f692), Apache License 2.0. Files were modified for Nigerian law and practice. Not endorsed by Anthropic.
